@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+.venv/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Output files
+combined.pdf
